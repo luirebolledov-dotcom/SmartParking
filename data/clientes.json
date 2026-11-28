@@ -1,0 +1,23 @@
+[
+    {
+        "nombre": "Juan Pérez",
+        "rut": "11111111-1",
+        "email": "juan@gmail.com",
+        "telefono": "+56911112222",
+        "tipo": "NORMAL"
+    },
+    {
+        "nombre": "María González",
+        "rut": "22222222-2",
+        "email": "maria@gmail.com",
+        "telefono": "+56933334444",
+        "tipo": "PREMIUM"
+    },
+    {
+        "nombre": "Pedro Soto",
+        "rut": "33333333-3",
+        "email": "correo@ej.com",
+        "telefono": "123",
+        "tipo": "PREMIUM"
+    }
+]
